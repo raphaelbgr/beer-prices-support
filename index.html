@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beer Prices — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f4efe6; color: #1a1712;
+  }
+  @media (prefers-color-scheme: dark) { body { background: #1a1712; color: #f4efe6; } }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 48px 22px 72px; }
+  header { text-align: center; margin-bottom: 36px; }
+  .mark { font-size: 56px; line-height: 1; }
+  h1 { font-size: 30px; margin: 14px 0 4px; }
+  .tag { color: #9a5b00; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .tag { color: #ffc83d; } }
+  h2 { font-size: 21px; margin: 34px 0 8px; }
+  .card {
+    background: rgba(255,255,255,.55); border: 1px solid rgba(0,0,0,.08);
+    border-radius: 18px; padding: 20px 22px; margin-top: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    .card { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12); }
+  }
+  a { color: #9a5b00; }
+  @media (prefers-color-scheme: dark) { a { color: #ffc83d; } }
+  .btn {
+    display: inline-block; margin-top: 8px; padding: 12px 20px; border-radius: 999px;
+    background: #9a5b00; color: #fff !important; text-decoration: none; font-weight: 600;
+  }
+  footer { margin-top: 48px; text-align: center; font-size: 14px; opacity: .7; }
+  ul { padding-left: 20px; } li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">🍺</div>
+    <h1>Beer Prices</h1>
+    <div class="tag">Cheapest beer per litre</div>
+  </header>
+
+  <p>Beer Prices helps you find the best beer value at a glance: type in the
+  prices, and it instantly ranks them by price per litre — by single unit or by
+  the pack, cans vs. bottles. No account, no ads, no tracking.</p>
+
+  <h2>Support</h2>
+  <div class="card">
+    <p>Questions, bugs, or feedback? We'd love to hear from you.</p>
+    <a class="btn" href="mailto:raphaelbgr@gmail.com?subject=Beer%20Prices%20Support">Email Support</a>
+    <p style="margin-top:14px;font-size:15px;opacity:.8">
+      raphaelbgr@gmail.com — we usually reply within a couple of days.</p>
+  </div>
+
+  <h2>FAQ</h2>
+  <div class="card">
+    <ul>
+      <li><b>How is the ranking calculated?</b> By price per litre — total price
+      ÷ total volume (millilitres × quantity). Lowest wins.</li>
+      <li><b>Unit vs. By pack?</b> "Unit" compares single containers; "By pack"
+      compares full packs/crates using the pack quantity you set.</li>
+      <li><b>Does it work in my currency?</b> Yes — prices format automatically
+      for your region (R$, $, and more).</li>
+      <li><b>Is my data sent anywhere?</b> No. Everything stays on your device.</li>
+    </ul>
+  </div>
+
+  <p style="margin-top:28px"><a href="privacy.html">Privacy Policy →</a></p>
+
+  <footer>© 2026 Raphael Bernardo · Beer Prices</footer>
+</div>
+</body>
+</html>
